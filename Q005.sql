@@ -1,7 +1,6 @@
 ---Q. 5
-SELECT ProductKey, ProductName
+SELECT DISTINCT ProductKey
 FROM DimProduct
 
-SELECT ProductKey, SalesQuantity
+SELECT DISTINCT ProductKey
 FROM FactSales
-where SalesQuantity = 0

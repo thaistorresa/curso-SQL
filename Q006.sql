@@ -1,0 +1,5 @@
+---ORDENANDO E FILTRANDO
+---Q. 1
+SELECT TOP 100 *
+FROM FactSales
+ORDER BY SalesAmount DESC

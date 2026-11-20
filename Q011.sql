@@ -1,0 +1,9 @@
+---ORDENANDO E FILTRANDO
+---Q. 6
+SELECT *
+FROM DimStore
+WHERE Status = 'Off'
+
+SELECT *
+FROM DimStore
+WHERE CloseDate IS NOT NULL

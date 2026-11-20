@@ -3,7 +3,7 @@ SELECT TOP 100 *
 FROM DimCustomer
 
 --b.
-SELECT TOP 1886 *
+SELECT TOP(20) PERCENT *
 FROM DimCustomer
 
 --c. d.

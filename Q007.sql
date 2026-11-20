@@ -1,0 +1,7 @@
+--ORDENANDO E FILTRANDO
+---Q. 2
+SELECT TOP 10 UnitPrice, Weight, Size
+FROM DimProduct
+ORDER BY 1 DESC, 2 DESC, 3 DESC
+
+

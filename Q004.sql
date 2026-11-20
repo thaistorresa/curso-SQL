@@ -1,3 +1,3 @@
 ---Q. 4
-SELECT Manufacturer AS Fabricantes
+SELECT DISTINCT Manufacturer AS Fabricantes
 FROM DimProduct
